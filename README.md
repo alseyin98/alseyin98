@@ -80,9 +80,5 @@ EDA, cleaning and regression models (Linear, Lasso, Ridge, KNN) on Melbourne hou
   <img src="https://streak-stats.demolab.com?user=alseyin98&theme=github-dark-blue&hide_border=true" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alseyin98&theme=github-compact&hide_border=true&area=true" />
-</p>
-
 <!-- Footer banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
