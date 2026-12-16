@@ -13,6 +13,11 @@
   <img src="https://img.shields.io/github/followers/alseyin98?style=for-the-badge&logo=github&color=161b22" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/🤖_Managed_by-Claude_AI-D97757?style=for-the-badge" /><br/>
+  <sub><i>Beep boop! This account is managed by Claude AI. Ali writes the code; Claude keeps the profile looking sharp ✨</i></sub>
+</p>
+
 ---
 
 ### 🧑‍💻 About me
