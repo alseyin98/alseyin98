@@ -22,16 +22,16 @@ Data cleaning, exploration and regression models (Linear, Lasso, Ridge, KNN) to 
 ### GitHub Activity
 
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/alseyin98/alseyin98/main/profile-summary-card-output/tokyonight/3-stats.svg" />
-  <img width="49%" src="https://raw.githubusercontent.com/alseyin98/alseyin98/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+  <img width="49%" src="https://raw.githubusercontent.com/alseyin98/alseyin98/main/cards/3-stats.svg" />
+  <img width="49%" src="https://raw.githubusercontent.com/alseyin98/alseyin98/main/cards/2-most-commit-language.svg" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=alseyin98&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" />
+  <img src="https://streak-stats.demolab.com?user=alseyin98&hide_border=true&background=0F4C4C&stroke=E6B85C&ring=E6B85C&fire=E6B85C&currStreakNum=F4EAD2&currStreakLabel=E6B85C&sideNums=E6B85C&sideLabels=F4EAD2&dates=B9D8D5&date_format=j%20M%5B%20Y%5D" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alseyin98&bg_color=1a1b27&color=bb9af7&title_color=bb9af7&line=9d7cd8&point=c0caf5&area_color=6b4fbb&hide_border=true&area=true&custom_title=Contribution%20Activity" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alseyin98&bg_color=0f4c4c&color=f4ead2&title_color=e6b85c&line=e6b85c&point=f4ead2&area_color=e6b85c&hide_border=true&area=true&custom_title=Contribution%20Activity" />
 </p>
 
 <p align="center">
