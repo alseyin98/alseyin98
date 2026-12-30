@@ -22,8 +22,8 @@ Data cleaning, exploration and regression models (Linear, Lasso, Ridge, KNN) to 
 ### GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alseyin98&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alseyin98&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://raw.githubusercontent.com/alseyin98/alseyin98/main/profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img height="180" src="https://raw.githubusercontent.com/alseyin98/alseyin98/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </p>
 
 <p align="center">
