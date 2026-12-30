@@ -21,3 +21,20 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
+
+      - name: Recolor the cards to match the Ali'm app icon
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          mkdir -p cards
+          for f in 2-most-commit-language 3-stats; do
+            sed -e 's/#1a1b27/#0f4c4c/gI' -e 's/#70a5fd/#e6b85c/gI' -e 's/#bf91f3/#e6b85c/gI' -e 's/#38bdae/#f4ead2/gI' \
+              profile-summary-card-output/tokyonight/$f.svg > cards/$f.svg
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards
+          git diff --cached --quiet && exit 0
+          git commit -m "Update cards"
+          git pull --rebase origin main
+          git push origin HEAD:main
