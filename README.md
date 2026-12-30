@@ -22,8 +22,8 @@ Data cleaning, exploration and regression models (Linear, Lasso, Ridge, KNN) to 
 ### GitHub Activity
 
 <p align="center">
-  <img height="180" src="https://raw.githubusercontent.com/alseyin98/alseyin98/main/profile-summary-card-output/tokyonight/3-stats.svg" />
-  <img height="180" src="https://raw.githubusercontent.com/alseyin98/alseyin98/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+  <img width="49%" src="https://raw.githubusercontent.com/alseyin98/alseyin98/main/profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img width="49%" src="https://raw.githubusercontent.com/alseyin98/alseyin98/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </p>
 
 <p align="center">
