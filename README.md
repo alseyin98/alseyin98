@@ -19,6 +19,12 @@ Habits &amp; tasks tracker for Android, built with Capacitor. Every push builds 
 **[Melbourne Housing Prediction](https://github.com/alseyin98/GolbalAIHub-HousingProject)**  
 Data cleaning, exploration and regression models (Linear, Lasso, Ridge, KNN) to predict Melbourne house prices. Global AI Hub final project.
 
+### Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=alseyin98&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D" />
+</p>
+
 ---
 
 <p align="center"><sub>🤖 This profile is maintained with help from Claude AI</sub></p>
